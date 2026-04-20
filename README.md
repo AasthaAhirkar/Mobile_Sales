@@ -1,4 +1,4 @@
-# 📱 Mobile Sales Dashboard | Power BI
+# 📱 Mobile Sales Insights | Power BI
 
 ## 📌 Project Overview
 The *Mobile Sales Dashboard* is an interactive Power BI project designed to analyze and visualize mobile sales data.  
